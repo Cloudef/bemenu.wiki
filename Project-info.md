@@ -2,7 +2,7 @@
 
 ##### Library and bindings
 
-[GNU Lesser General Public License]http://www.gnu.org/licenses/lgpl.html).
+[GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.html).
 
 ##### Programs and other sources
 [GNU General Public License](http://www.gnu.org/licenses/gpl.html).
@@ -16,7 +16,7 @@ with following exceptions:
 * indentation: 4 spaces long
 
 Python code will be formatted in
-[standard way]http://legacy.python.org/dev/peps/pep-0008/).
+[standard way](http://legacy.python.org/dev/peps/pep-0008/).
 
 
 ### Build system
