@@ -1,1 +1,1 @@
-Welcome to the bemenu wiki!
+Project [info](Project-info.md).
